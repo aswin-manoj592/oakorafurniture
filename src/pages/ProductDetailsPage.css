@@ -1,0 +1,46 @@
+/* ProductDetailsPage.css */
+
+.detail-gallery {
+  position: sticky;
+  top: 100px;
+}
+
+.detail-main-image-container {
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  background-color: var(--color-white);
+  padding: 2rem;
+}
+
+.detail-main-image {
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+  max-height: 700px;
+  transition: transform 0.5s ease;
+}
+
+.detail-main-image-container:hover .detail-main-image {
+  transform: scale(1.03);
+}
+
+.detail-specs-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 1.5rem;
+}
+
+.detail-specs-table tr {
+  border-bottom: 1px solid var(--color-border);
+}
+
+.detail-specs-table td {
+  padding: 1.5rem 0;
+  color: var(--color-secondary);
+}
+
+.detail-specs-table td:first-child {
+  font-weight: 500;
+  color: var(--color-primary);
+  width: 150px;
+}

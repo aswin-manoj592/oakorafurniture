@@ -1,0 +1,41 @@
+/* AboutPage.css */
+.about-hero {
+  position: relative;
+  padding: 14rem 0 8rem;
+  background-image: linear-gradient(rgba(26, 26, 26, 0.7), rgba(26, 26, 26, 0.7)), url('https://images.unsplash.com/photo-1616486029423-aaa4789e8c9a?auto=format&fit=crop&w=2000&q=80');
+  background-size: cover;
+  background-position: center;
+  background-attachment: fixed;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.about-hero .section-title {
+  color: var(--color-white);
+}
+
+.story-image {
+  border-radius: 2px;
+  box-shadow: 0 20px 40px rgba(0,0,0,0.1);
+  transform: translateY(0);
+  transition: transform var(--transition-slow);
+}
+
+.story-image:hover {
+  transform: translateY(-10px);
+}
+
+.value-card {
+  background: var(--color-white);
+  padding: 3rem 2rem;
+  border-top: 3px solid transparent;
+  transition: all var(--transition-fast);
+  box-shadow: var(--shadow-sm);
+  border-radius: 4px;
+}
+
+.value-card:hover {
+  border-top-color: var(--color-accent);
+  box-shadow: var(--shadow-lg);
+  transform: translateY(-5px);
+}

@@ -1,0 +1,78 @@
+/* ContactPage.css */
+.contact-hero {
+  padding: 10rem 0 6rem;
+  background-color: var(--color-accent-light);
+  text-align: center;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.contact-split {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  box-shadow: var(--shadow-lg);
+  background: var(--color-white);
+  border-radius: 8px;
+  overflow: hidden;
+  margin-top: -4rem;
+  position: relative;
+  z-index: 10;
+}
+
+@media (max-width: 900px) {
+  .contact-split {
+    grid-template-columns: 1fr;
+  }
+}
+
+.contact-form-side {
+  padding: 4rem;
+}
+
+.contact-info-side {
+  background: linear-gradient(rgba(26, 26, 26, 0.9), rgba(26, 26, 26, 0.9)), url('https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&fit=crop&w=1000&q=80');
+  background-size: cover;
+  background-position: center;
+  padding: 4rem;
+  color: var(--color-white);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.contact-input {
+  width: 100%;
+  padding: 1rem 0;
+  border: none;
+  border-bottom: 1px solid var(--color-border);
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: all var(--transition-fast);
+  margin-bottom: 2rem;
+}
+
+.contact-input:focus {
+  outline: none;
+  border-bottom-color: var(--color-primary);
+}
+
+.contact-input::placeholder {
+  color: #aaa;
+}
+
+.info-item {
+  margin-bottom: 2.5rem;
+}
+
+.info-item h4 {
+  color: var(--color-accent);
+  margin-bottom: 0.5rem;
+  font-family: var(--font-body);
+  letter-spacing: 1px;
+}
+
+.info-item p {
+  color: #ddd;
+  font-size: 1.1rem;
+  line-height: 1.5;
+}

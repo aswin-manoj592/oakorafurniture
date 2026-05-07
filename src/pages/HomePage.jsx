@@ -1,7 +1,7 @@
 import { useState, useEffect } from 'react';
 import { Link } from 'react-router-dom';
 import axios from 'axios';
-import { ShieldCheck, Tags, Truck, Grid2x2 } from 'lucide-react';
+import { ShieldCheck, Tags, Truck, Grid2x2, Command, Feather, Wind, Leaf, Hexagon } from 'lucide-react';
 import ProductCard from '../components/ProductCard';
 import './HomePage.css';
 
@@ -151,7 +151,39 @@ const HomePage = () => {
         </div>
       </section>
 
-      {/* 6. PROMOTIONAL BANNERS */}
+      {/* 6. BRANDS SECTION */}
+      <section className="brands-section animate-fade">
+        <div className="container">
+          <div style={{ textAlign: 'center', marginBottom: '3rem' }}>
+            <span className="section-subtitle" style={{ fontSize: '0.85rem' }}>Trusted Partners</span>
+            <h2 style={{ fontSize: '2rem', margin: 0, fontFamily: 'var(--font-heading)' }}>Brands We Carry</h2>
+          </div>
+          <div className="brands-grid">
+            <div className="brand-item">
+              <Command size={28} />
+              <span>Lumina</span>
+            </div>
+            <div className="brand-item">
+              <Feather size={28} />
+              <span>Urbanique</span>
+            </div>
+            <div className="brand-item">
+              <Wind size={28} />
+              <span>NordicHome</span>
+            </div>
+            <div className="brand-item">
+              <Leaf size={28} />
+              <span>EcoLiving</span>
+            </div>
+            <div className="brand-item">
+              <Hexagon size={28} />
+              <span>Atelier</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      {/* 7. PROMOTIONAL BANNERS */}
       <section className="promotional-banners-section container my-section">
         <div className="promo-banner-split">
           <div className="promo-img-wrapper">

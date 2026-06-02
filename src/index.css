@@ -1,26 +1,27 @@
 :root {
-  --color-bg: #FDFBFC;
+  --color-bg: #FAF8F5;
   --color-white: #FFFFFF;
-  --color-primary: #111111;
-  --color-secondary: #6D635B;
-  --color-accent: #B28256;
-  --color-accent-light: #F2EBE3;
-  --color-border: #E5DFD8;
+  --color-primary: #1C1917;
+  --color-secondary: #78716C;
+  --color-accent: #B38F5D;
+  --color-accent-hover: #997544;
+  --color-accent-light: #F5F1E9;
+  --color-border: #E6DFD5;
   
-  --color-glass-bg: rgba(255, 255, 255, 0.65);
-  --color-glass-border: rgba(255, 255, 255, 0.4);
-  --color-glass-shadow: rgba(0, 0, 0, 0.08);
-  --color-overlay: rgba(0, 0, 0, 0.4);
+  --color-glass-bg: rgba(255, 255, 255, 0.45);
+  --color-glass-border: rgba(255, 255, 255, 0.3);
+  --color-glass-shadow: rgba(28, 25, 23, 0.05);
+  --color-overlay: rgba(28, 25, 23, 0.4);
 
-  --font-heading: 'Playfair Display', serif;
-  --font-body: 'Inter', sans-serif;
+  --font-heading: 'Cormorant Garamond', serif;
+  --font-body: 'Outfit', sans-serif;
   
-  --shadow-sm: 0 4px 15px rgba(0,0,0,0.05);
-  --shadow-md: 0 10px 30px rgba(0,0,0,0.08);
-  --shadow-lg: 0 20px 50px rgba(0,0,0,0.12);
+  --shadow-sm: 0 4px 15px rgba(28,25,23,0.04);
+  --shadow-md: 0 10px 30px rgba(28,25,23,0.06);
+  --shadow-lg: 0 20px 50px rgba(28,25,23,0.08);
   
-  --transition-fast: 0.3s cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-slow: 0.7s cubic-bezier(0.4, 0, 0.2, 1);
+  --transition-fast: 0.3s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-slow: 0.8s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 * {
@@ -35,6 +36,23 @@ body {
   color: var(--color-primary);
   line-height: 1.6;
   -webkit-font-smoothing: antialiased;
+  letter-spacing: 0.2px;
+}
+
+/* Custom Luxury Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-bg);
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-border);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: var(--color-accent);
 }
 
 h1, h2, h3, h4, h5, h6 {
@@ -74,18 +92,21 @@ button {
 
 /* Elegant Typography Lines */
 .section-title {
-  font-size: 3rem;
+  font-size: 3.5rem;
+  font-weight: 400;
   margin-bottom: 3rem;
   text-align: center;
+  letter-spacing: 0.5px;
 }
 
 .section-subtitle {
   font-family: var(--font-body);
-  font-size: 0.85rem;
+  font-size: 0.8rem;
+  font-weight: 500;
   text-transform: uppercase;
-  letter-spacing: 2px;
+  letter-spacing: 3px;
   color: var(--color-accent);
-  margin-bottom: 1rem;
+  margin-bottom: 1.2rem;
   display: block;
   text-align: center;
 }
@@ -95,44 +116,60 @@ button {
   background-color: var(--color-primary);
   color: var(--color-white);
   padding: 1rem 2.5rem;
-  font-size: 0.9rem;
-  letter-spacing: 1px;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
   text-transform: uppercase;
   border: 1px solid var(--color-primary);
+  font-weight: 500;
+  border-radius: 4px;
+  box-shadow: 0 4px 12px rgba(28, 25, 23, 0.08);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .btn-solid:hover {
-  background-color: transparent;
-  color: var(--color-primary);
+  background-color: var(--color-accent);
+  border-color: var(--color-accent);
+  color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(179, 143, 93, 0.25);
 }
 
 .btn-outline {
   border: 1px solid var(--color-primary);
   color: var(--color-primary);
   padding: 1rem 2.5rem;
-  font-size: 0.9rem;
-  letter-spacing: 1px;
+  font-size: 0.85rem;
+  letter-spacing: 2px;
   text-transform: uppercase;
+  font-weight: 500;
+  border-radius: 4px;
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .btn-outline:hover {
   background-color: var(--color-primary);
+  border-color: var(--color-primary);
   color: var(--color-white);
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(28, 25, 23, 0.15);
 }
 
 .btn-link {
-  font-family: var(--font-heading);
-  font-size: 1.1rem;
-  font-style: italic;
+  font-family: var(--font-body);
+  font-size: 0.9rem;
+  font-weight: 500;
+  letter-spacing: 1px;
+  text-transform: uppercase;
   display: inline-flex;
   align-items: center;
   gap: 0.5rem;
-  border-bottom: 1px solid transparent;
-  padding-bottom: 0.2rem;
+  color: var(--color-accent);
+  transition: all 0.3s ease;
 }
 
 .btn-link:hover {
-  border-bottom-color: var(--color-primary);
+  color: var(--color-accent-hover);
+  transform: translateX(4px);
 }
 
 /* Navbar */
@@ -379,4 +416,11 @@ button {
 
 .opacity-0 {
   opacity: 0;
+}
+
+.nav-btn-admin:hover {
+  background-color: var(--color-accent) !important;
+  color: var(--color-white) !important;
+  border-color: var(--color-accent) !important;
+  transform: translateY(-1px);
 }

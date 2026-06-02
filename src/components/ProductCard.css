@@ -1,35 +1,37 @@
-/* ProductCard.css */
+/* ProductCard.css - Premium Luxury Cards */
 
 .lux-product-card {
   text-decoration: none;
   display: block;
-  group: product; /* useful for tailwind-like arbitrary child targeting, but we'll use CSS nesting */
-  transition: all 0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .lux-product-img-wrapper {
   position: relative;
   overflow: hidden;
-  border-radius: 8px;
-  aspect-ratio: 1/1; /* Square images keep cards smaller vertically */
-  background-color: #f5f5f5;
-  margin-bottom: 1rem;
+  border-radius: 12px;
+  aspect-ratio: 1/1;
+  background-color: var(--color-accent-light);
+  margin-bottom: 1.2rem;
+  border: 1px solid var(--color-border);
   box-shadow: var(--shadow-sm);
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .lux-product-img {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transition: transform 0.9s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  transition: transform 1.2s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .lux-product-card:hover .lux-product-img {
-  transform: scale(1.07);
+  transform: scale(1.04);
 }
 
 .lux-product-card:hover .lux-product-img-wrapper {
-  box-shadow: 0 15px 40px rgba(0, 0, 0, 0.08);
+  box-shadow: 0 20px 40px rgba(28, 25, 23, 0.08);
+  border-color: var(--color-accent);
 }
 
 .lux-product-overlay {
@@ -37,13 +39,13 @@
   bottom: 0;
   left: 0;
   right: 0;
-  padding: 2rem;
-  background: linear-gradient(transparent, rgba(0,0,0,0.4));
+  padding: 1.5rem;
+  background: linear-gradient(transparent, rgba(28, 25, 23, 0.4));
   display: flex;
-  justify-content: flex-end;
+  justify-content: center;
   opacity: 0;
-  transform: translateY(10px);
-  transition: all 0.4s ease;
+  transform: translateY(20px);
+  transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .lux-product-card:hover .lux-product-overlay {
@@ -52,16 +54,23 @@
 }
 
 .lux-view-btn {
-  background: rgba(255, 255, 255, 0.9);
-  color: #1a1a1a;
-  padding: 0.6rem 1.2rem;
+  background: var(--color-white);
+  color: var(--color-primary);
+  padding: 0.6rem 1.4rem;
   border-radius: 30px;
   font-family: var(--font-body);
-  font-size: 0.85rem;
-  letter-spacing: 1px;
+  font-size: 0.8rem;
+  letter-spacing: 1.5px;
   text-transform: uppercase;
   font-weight: 500;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
   backdrop-filter: blur(4px);
+  transition: all 0.3s ease;
+}
+
+.lux-product-card:hover .lux-view-btn {
+  background-color: var(--color-primary);
+  color: var(--color-white);
 }
 
 .lux-product-info {
@@ -73,15 +82,20 @@
 
 .lux-product-name {
   font-family: var(--font-heading);
-  font-size: 1.05rem;
-  font-weight: 600;
+  font-size: 1.4rem;
+  font-weight: 400;
   color: var(--color-primary);
   margin: 0;
+  transition: color 0.3s ease;
+}
+
+.lux-product-card:hover .lux-product-name {
+  color: var(--color-accent);
 }
 
 .lux-product-price {
   font-family: var(--font-body);
-  font-size: 0.95rem;
+  font-size: 1rem;
   font-weight: 500;
   color: var(--color-accent);
 }
@@ -91,7 +105,7 @@
   font-size: 0.75rem;
   color: var(--color-secondary);
   text-transform: uppercase;
-  letter-spacing: 1px;
+  letter-spacing: 2px;
   margin-bottom: 0.3rem;
   display: block;
 }

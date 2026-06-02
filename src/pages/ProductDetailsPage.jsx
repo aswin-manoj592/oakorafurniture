@@ -48,6 +48,7 @@ const ProductDetailsPage = () => {
           </div>
 
           {/* Details Area */}
+          {/* Details Area */}
           <div style={{ paddingTop: '2rem' }}>
             <span style={{ fontFamily: 'var(--font-body)', fontSize: '0.85rem', textTransform: 'uppercase', letterSpacing: '2px', color: 'var(--color-accent)', marginBottom: '1rem', display: 'block' }}>
               {product.category} Collection
